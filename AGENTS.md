@@ -1,6 +1,3 @@
-<!-- WS_STATIC_START adapter=rules-v2 inputs=25595bdf899bb945dfd9e2c26ee881bf80218740d5a37ef5886525e8bbfc9450 -->
-<!-- Generated file: do not edit by hand. These rules are maintained in the owner's rule source and re-rendered here. -->
-
 ## Production reservation
 
 The single definition of the production reservation. Other tiers, skills and gates point here.
@@ -81,4 +78,3 @@ article to GitHub is this repository's production release.
   three action checklists.
 - `brief.md` is the single source; after changing it, go back to stage 1 and
   realign.
-<!-- WS_STATIC_END -->
